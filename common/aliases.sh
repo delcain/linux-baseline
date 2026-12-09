@@ -1,0 +1,12 @@
+# shellcheck shell=bash
+alias ls='ls --color=auto'
+alias ll='ls -alFh'
+alias la='ls -A'
+alias l='ls -CF'
+alias grep='grep --color=auto'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias df='df -h'
+alias free='free -h'
+alias ports='ss -tulnp'
+alias cls='clear'
