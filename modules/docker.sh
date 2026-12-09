@@ -1,0 +1,9 @@
+# shellcheck shell=bash
+alias d='docker'
+alias dc='docker compose'
+alias dps='docker ps'
+alias dpa='docker ps -a'
+alias dclogs='docker compose logs -f --tail 100'
+alias dcps='docker compose ps'
+alias dstats='docker stats'
+alias dspace='docker system df'
